@@ -14,7 +14,7 @@ Then `Classic Subtitle` is for you! A very simple mod for **Call of Duty: Black 
 
 ## Installation
 1. Go to the [release page](https://github.com/Dbkilleur/Classic_Subtitles/releases) and get the latest version.
-2. Download the `.ZIP` file and extract its content to your game folder: `Call of Duty>_retail_>cod25>kronos>mods`. The final path should look like this: `kronos>mods>classic_subtitle>[mod's files]`.
+2. Download the `.ZIP` file and extract its content to your game folder: `Call of Duty>_retail_>cod25>kronos>mods`. The final path should look like this: `kronos>mods>classic_subtitles>[mod's files]`.
 3. In Kronos launcher, make sure the mod is turned on in the `Library` tab.
 4. Start the game, and enjoy!
 
