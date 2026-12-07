@@ -1,6 +1,6 @@
 <div align="center">
 
-# Perk Remove - Expanded
+# Classic Subtitle
 ![Version](https://img.shields.io/github/v/release/Dbkilleur/Classic_Subtitle?color=orange) ![Game](https://img.shields.io/badge/game-Black%20Ops%207-purple) ![Client](https://img.shields.io/badge/client-Kronos-black)
 
 A Black Ops 7 Kronos client mod that gives subtitles their old look from prior to Black Ops 6 (centered and smaller).
